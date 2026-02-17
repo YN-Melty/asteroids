@@ -13,10 +13,11 @@ def main():
         log_state()
         for event in pygame.event.get():
             pass
-            screen.fill("black")
-            pygame.display.flip()
-            if event.type == pygame.QUIT:
+        if event.type == pygame.QUIT:
                 return
+
+        screen.fill("black")
+        pygame.display.flip()
 
 if __name__ == "__main__":
     main()
