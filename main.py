@@ -54,9 +54,8 @@ def main():
                 shotHit = asteroi.collides_with(shot)
                 if shotHit == True:
                     log_event("asteroid_shot")
-                    pygame.sprite.Sprite.kill(asteroi)
-                    pygame.sprite.Sprite.kill(shot)
-            
+                    asteroi.split()
+                    shot.kill()            
 
         screen.fill("black")
         for someShitToDraw in drawable:
